@@ -65,3 +65,7 @@ examples https://github.com/epigeneticstoocean/2018_L18-adult-methylation/blob/m
 | 4    | 0.46552035                 | 0.28213028                |
 | 5    | 0.30604057                 | 0.34016969                |
 | 6    | 0.39104129                 | 0.35860854                |
+
+https://github.com/epigeneticstoocean/2018_L18-adult-methylation/blob/main/analyses/female.vs.male_fpkm_CoV.csv
+
+https://github.com/epigeneticstoocean/2018_L18-adult-methylation/blob/main/analyses/treatment_fpkm_CoV.csv
