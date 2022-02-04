@@ -75,3 +75,27 @@ examples https://github.com/epigeneticstoocean/2018_L18-adult-methylation/blob/m
 https://github.com/epigeneticstoocean/2018_L18-adult-methylation/blob/main/analyses/female.vs.male_fpkm_CoV.csv
 
 https://github.com/epigeneticstoocean/2018_L18-adult-methylation/blob/main/analyses/treatment_fpkm_CoV.csv
+
+
+
+## CoV in genes
+
+https://github.com/epigeneticstoocean/2018_L18-adult-methylation/blob/main/analyses/genes_control.vs.exposed_fpkm_CoV_df.csv
+
+
+https://github.com/epigeneticstoocean/2018_L18-adult-methylation/blob/main/analyses/genes_female.vs.male_fpkm_CoV_df.csv
+
+| gene_ids          | males_FPKM_Coeff_of_Var | females_FPKM_Coeff_of_Var |
+|-------------------|-------------------------|---------------------------|
+| gene-ATP6         | 1.15545705596927        | 0.149096659785733         |
+| gene-COX1         | 1.39634102662561        | 0.181589724578984         |
+| gene-COX2         | 1.43612795362794        | 0.250753335482762         |
+| gene-COX3         | 1.30551856310895        | 0.267562082325178         |
+| gene-CYTB         | 1.41707594238854        | 0.302592376705342         |
+| gene-LOC111099029 | 1.14211530865077        | 1.65780921699808          |
+| gene-LOC111099030 | 0.834223688360783       | 1.94973054302999          |
+| gene-LOC111099031 | 0.638739125211537       | NA                        |
+
+
+https://github.com/epigeneticstoocean/2018_L18-adult-methylation/blob/main/analyses/genes_treatment_fpkm_CoV_df.csv
+
