@@ -13,3 +13,17 @@
 4. Post your UW Net ID [in the repo Issue](https://github.com/sr320/ceabigr/issues) you created.
 
 5. Steven or Sam will send you a direct message in [the CEABIGR Slack](https://uw-zoc1000.slack.com/archives/C030SCXH63E) with your RStudio Server login credentials.
+
+---
+
+### Accessing RStudio Server
+
+1. Activate Husky OnNet VPN service.
+
+2. Paste the following URL in your internet browser:
+
+    - `http://172.25.149.12:8787`
+
+    - If you receive a notice from your browser regarding "insecure connection", you may safely ignore this and proceed.
+
+3. Use login credentials provided by Steven or Sam.
