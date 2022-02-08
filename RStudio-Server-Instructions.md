@@ -27,3 +27,5 @@
     - If you receive a notice from your browser regarding "insecure connection", you may safely ignore this and proceed.
 
 3. Use login credentials provided by Steven or Sam.
+
+4. If you encounter any issues, please [create a new Issue](https://github.com/sr320/ceabigr/issues). Please post screenshots _and_ paste text of any error messages you encounter.
