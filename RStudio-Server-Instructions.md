@@ -2,9 +2,9 @@
 
 1. Request RStudio Server access using [the repo Issues](https://github.com/sr320/ceabigr/issues).
 
-  - If you already have a UW NetID, proceed to Step #3.
+    - If you already have a UW NetID, proceed to Step #3.
 
-  - If you _do not_ have a UW NetID, proceed to Step #2.
+    - If you _do not_ have a UW NetID, proceed to Step #2.
 
 2. If you are _not_ an existing UW employee/student, you will receive instructions from UW IT with instructions on how to register with UW and receive a UW NetID. Steven or Sam will notify you in the [the repo Issue you created](https://github.com/sr320/ceabigr/issues) when you can proceed to Step 3.
 
