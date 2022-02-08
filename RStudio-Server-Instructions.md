@@ -1,12 +1,12 @@
 ### Request Access to RStudio Server
 
-1. Request RStudio Server access using [the repo Issues](https://github.com/sr320/ceabigr/issues).
+1. Request RStudio Server access using [the repo Issues](https://github.com/sr320/ceabigr/issues). If you are _not_ an existing UW employee/student, please provide a current email address.
 
     - If you already have a UW NetID, proceed to Step #3.
 
     - If you _do not_ have a UW NetID, proceed to Step #2.
 
-2. If you are _not_ an existing UW employee/student, you will receive instructions from UW IT with instructions on how to register with UW and receive a UW NetID. Steven or Sam will notify you in the [the repo Issue you created](https://github.com/sr320/ceabigr/issues) when you can proceed to Step 3.
+2. If you are _not_ an existing UW employee/student, please provide Sam with a current email addressyou will receive instructions from UW IT with instructions on how to register with UW and receive a UW NetID. Steven or Sam will notify you in the [the repo Issue you created](https://github.com/sr320/ceabigr/issues) when you can proceed to Step 3.
 
 3. Once you have a UW NetID, download and install [Husky OnNet](https://itconnect.uw.edu/connect/uw-networks/about-husky-onnet/use-husky-onnet/). This is a VPN service that provides access to computers hosted on the UW network.
 
