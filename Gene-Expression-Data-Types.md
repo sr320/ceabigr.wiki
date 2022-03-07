@@ -1,4 +1,19 @@
-# _Crassostrea virginia_ 
+# _Crassostrea virginia_
+
+## Hisat2/StringTie alignment files (sorted BAM) are found in sample-specific subdirectories here:
+
+https://gannet.fish.washington.edu/Atumefaciens/20220225_cvir_stringtie_GCF_002022765.2_isoforms/
+
+  - Merged BAM file (79GB):
+
+    - [20220225_cvir_stringtie_GCF_002022765.2_isoforms/20220225_cvir_stringtie_GCF_002022765-sorted-bams-merged.bam](https://gannet.fish.washington.edu/Atumefaciens/20220225_cvir_stringtie_GCF_002022765.2_isoforms/20220225_cvir_stringtie_GCF_002022765-sorted-bams-merged.bam)
+
+      - MD5 checksum:
+
+        - `7912e86b241ddf49918e3eae89423898`
+
+---
+
 
 ## gene-level expression (fpkm)
 format 
