@@ -34,3 +34,18 @@ files here include
 [sampleID]_R2_val_2_fastqc.html
 [sampleID]_R2_val_2_fastqc.zip
 ```
+
+and at https://gannet.fish.washington.edu/seashell/bu-mox/scrubbed/120321-cvBS/
+
+```
+[sampleID]_R1_val_1_10x.bedgraph
+[sampleID]_R1_val_1_10x.tab
+[sampleID]_R1_val_1_5x.bedgraph
+[sampleID]_R1_val_1_5x.tab
+[sampleID]_R1_val_1_bismark_bt2_pe.deduplicated.bam
+[sampleID]_R1_val_1_bismark_bt2_pe.deduplicated.bismark.cov.gz
+[sampleID]_R1_val_1_bismark_bt2_pe.deduplicated.sorted.bam
+[sampleID]_R1_val_1_bismark_bt2_pe.deduplicated.sorted.bam.bai
+[sampleID]_R1_val_1.CpG_report.merged_CpG_evidence.cov
+[sampleID]_R1_val_1.CpG_report.txt
+```
