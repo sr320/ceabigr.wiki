@@ -12,3 +12,25 @@ BS Data https://gannet.fish.washington.edu/seashell/bu-mox/data/cvirg/
 
 
 # DNA Methylation Data 
+
+Bismark output at 
+
+files here include
+
+```
+[sampleID]_R1_val_1_bismark_bt2_pe.bam
+[sampleID]_R1_val_1_bismark_bt2_pe.deduplicated.bam
+[sampleID]_R1_val_1_bismark_bt2_pe.deduplicated.bedGraph.gz
+[sampleID]_R1_val_1_bismark_bt2_pe.deduplicated.bismark.cov.gz
+[sampleID]_R1_val_1_bismark_bt2_pe.deduplicated.M-bias.txt
+[sampleID]_R1_val_1_bismark_bt2_pe.deduplicated.sorted.bam
+[sampleID]_R1_val_1_bismark_bt2_pe.deduplicated.sorted.bam.bai
+[sampleID]_R1_val_1_bismark_bt2_pe.deduplicated_splitting_report.txt
+[sampleID]_R1_val_1_bismark_bt2_pe.deduplication_report.txt
+[sampleID]_R1_val_1_bismark_bt2_PE_report.html
+[sampleID]_R1_val_1_bismark_bt2_PE_report.txt
+[sampleID]_R1_val_1_fastqc.html
+[sampleID]_R1_val_1_fastqc.zip
+[sampleID]_R2_val_2_fastqc.html
+[sampleID]_R2_val_2_fastqc.zip
+```
