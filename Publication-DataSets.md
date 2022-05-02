@@ -13,7 +13,7 @@ BS Data https://gannet.fish.washington.edu/seashell/bu-mox/data/cvirg/
 
 # DNA Methylation Data 
 
-Bismark output at 
+Bismark output at https://gannet.fish.washington.edu/seashell/bu-mox/scrubbed/071521-cvBS/
 
 files here include
 
