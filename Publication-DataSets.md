@@ -3,6 +3,7 @@ This page represents a location where we can insert URLs to critical data sets d
 
 # Raw Sequence Data
 
+BS Data https://gannet.fish.washington.edu/seashell/bu-mox/data/cvirg/
 
 
 # Gene Expression Data
