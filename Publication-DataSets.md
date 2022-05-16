@@ -49,3 +49,9 @@ and at https://gannet.fish.washington.edu/seashell/bu-mox/scrubbed/120321-cvBS/
 [sampleID]_R1_val_1.CpG_report.merged_CpG_evidence.cov
 [sampleID]_R1_val_1.CpG_report.txt
 ```
+
+
+### 10x coverage files (SNP corrected)
+at https://gannet.fish.washington.edu/seashell/ceabigr/output/methylation-landscape/
+
+[sampleID]_R1_val_1_10x.SNPcorr.bedgraph
