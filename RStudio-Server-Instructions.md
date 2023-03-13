@@ -35,3 +35,5 @@
 ### Administration Instructions
 
 1. Steven/Sam go here to sponsor UW NetID: https://uwnetid.washington.edu/sponsor/
+
+2. After acceptance by user, provision access to Husky OnNet with their UW NetID: https://provision.uw.edu/
