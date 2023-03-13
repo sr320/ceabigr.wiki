@@ -29,3 +29,9 @@
 3. Use login credentials provided by Steven or Sam.
 
 4. If you encounter any issues, please [create a new Issue](https://github.com/sr320/ceabigr/issues). Please post screenshots _and_ paste text of any error messages you encounter.
+
+---
+
+### Administration Instructions
+
+1. Steven/Sam go here to sponsor UW NetID: https://uwnetid.washington.edu/sponsor/
