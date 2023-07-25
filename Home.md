@@ -1,5 +1,7 @@
 Welcome to the ceabigr wiki!
 
+- [Manuscript draft](https://docs.google.com/document/d/1O63kXExAe-bBPXv6fTEZAof8Q2-ARI5Y3XyD5oxkiGE/edit#heading=h.cmsdeulk6pg5) (Google Doc)
+
 This project relies on the following [_Crassostrea virginica_ (Eastern oyster)](https://en.wikipedia.org/wiki/Eastern_oyster) core data available from NCBI:
 
 ### Genome: 
